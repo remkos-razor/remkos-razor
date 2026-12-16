@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://remkos-razor.github.io/remkos-razor/sitemap.xml
